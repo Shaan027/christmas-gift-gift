@@ -1,0 +1,9 @@
+# Source PDFs and personal/private flipbooks never get committed
+*.pdf
+*.epub
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
